@@ -4,11 +4,12 @@ CHATSHARE 起始页是一款简洁、实用、可个性化的浏览器主页。
 
 默认提供以下常用入口：
 
-- ChatShare 使用教程
-- ChatShare 激活码
-- API 使用
+- [ChatShare 使用教程](https://doc-chatshare.apifox.cn)
+- [ChatShare 激活码](https://chatshare.ren)
+- [ChatShare 激活码](https://chatshare.ren)
+- [API 使用](https://gaccode.apifox.cn)
 
-项目由 [caicats 团队](https://chatshare.ren)维护，基于 [QUIK](https://github.com/quik-page/quik2) 开发。
+项目由 [caicats 团队](https://chatshare.ren)维护，基于QUIK开发。
 
 ## 开源许可
 
