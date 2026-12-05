@@ -105,6 +105,30 @@
   padding-left: 10px;
   line-height: 30px;
 }
+
+/* ChatShare 关于弹窗内容较长，必须从顶部开始布局，否则上半部分会被居中裁切。 */
+.d-c.about-dialog{
+  box-sizing: border-box;
+  display: block;
+  height: 100%;
+  padding: 38px 44px 34px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  text-align: left;
+}
+.d-c.about-dialog .ab-logo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: auto;
+  min-height: 76px;
+  margin: 8px auto 28px;
+  visibility: visible;
+  opacity: 1;
+}
+@media(max-width:600px){
+  .d-c.about-dialog{padding:48px 22px 28px}
+}
 .thank-con ul{
   margin: 15px 0;
   margin-left:15px;
