@@ -383,7 +383,7 @@ body.dark .chatshare-info-scroll .official-warning{color:#ff9a78}
   text-align:left;
 }
 .about-dialog .close{position:absolute;top:14px;right:18px;font-size:24px;cursor:pointer}
-.about-dialog .ab-logo{display:flex;justify-content:center;margin:8px 0 28px}
+.about-dialog .ab-logo{display:flex!important;justify-content:center;align-items:center;min-height:76px;margin:8px 0 28px;visibility:visible!important;opacity:1!important}
 .about-chatshare-wordmark,.oobe-chatshare-wordmark{
   display:flex;
   justify-content:center;
@@ -403,16 +403,15 @@ body.dark .about-chatshare-wordmark,body.dark .oobe-chatshare-wordmark{color:var
 .official-links{max-width:640px;margin:26px auto 0;padding-top:22px;border-top:1px solid var(--hr-color)}
 body.dark .official-links{border-color:var(--hr-color-dark)}
 .official-links h2{margin:0 0 14px;font-size:20px;font-weight:600;text-align:center}
-.official-links p{display:grid;grid-template-columns:190px minmax(0,1fr);gap:14px;margin:0;padding:9px 0;line-height:1.45}
-.official-links p span{font-weight:600}
+.official-links p{display:block;margin:0;padding:10px 0;line-height:1.45}
+.official-links p span{display:block;margin-bottom:5px;font-weight:600}
 .official-links p a{overflow-wrap:anywhere}
 .official-help{max-width:640px;margin:20px auto 0;padding:14px 16px;border-radius:12px;background:var(--el-hover-mild);line-height:1.65;text-align:center}
 body.dark .official-help{background:var(--el-hover-color-dark)}
 .oobedia .part.a2 .imglogo{display:flex;justify-content:center;margin:36px 0 24px}
-.oobedia .part.a2 .oobe-chatshare-wordmark{font-size:clamp(42px,7vw,76px)}
+.oobedia .part.a2 .oobe-chatshare-wordmark{font-size:clamp(24px,3.5vw,38px)}
 @media(max-width:600px){
   .about-dialog{padding:48px 22px 28px}
-  .about-chatshare-wordmark,.oobe-chatshare-wordmark{font-size:36px;letter-spacing:.07em}
-  .official-links p{display:block;padding:10px 0}
-  .official-links p span{display:block;margin-bottom:4px}
+  .about-chatshare-wordmark{font-size:36px;letter-spacing:.07em}
+  .oobe-chatshare-wordmark{font-size:24px;letter-spacing:.07em}
 }
