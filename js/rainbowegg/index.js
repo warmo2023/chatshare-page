@@ -93,7 +93,7 @@ setTimeout(() => {
                     $(".loading-f p").html(m[d]);
                     a = setInterval(() => {
                         d = Math.floor(Math.random() * m.length);
-                        $(".loading-f p").html('QUIK 2.4.1 - 彩蛋 - RainbowCat ' + m[d]);
+                        $(".loading-f p").html('CHATSHARE - 彩蛋 - RainbowCat ' + m[d]);
                     }, 250)
                 }, 35000)
                 setTimeout(() => {

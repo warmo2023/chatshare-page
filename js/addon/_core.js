@@ -66,7 +66,7 @@ function deAddon(addon_code) {
   } else {
     return {
       error: true,
-      msg: 'not QUIK addon'
+      msg: '不是有效的CHATSHARE插件'
     }
   }
 }
@@ -141,7 +141,7 @@ function joinPath(a, b) {
 var initsto = storage('addon', {
   sync: true,
   title: "插件",
-  desc: "QUIK起始页插件数据",
+  desc: "CHATSHARE起始页插件数据",
   rewrite(ast, k2, a) {
     return new Promise(function (r) {
       if (Object.keys(a).length == 0) { r(); return; }

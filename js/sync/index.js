@@ -205,7 +205,7 @@ function drawExportDialog() {
       }
     })
     getJSON(op).then((res) => {
-      download(JSON.stringify(res), 'quik-2-exportdata.json');
+      download(JSON.stringify(res), 'chatshare-exportdata.json');
     })
     exportDataDialog.close();
   }
@@ -257,8 +257,8 @@ function drawImportDialog() {
 }
 
 var quik1si = new SettingItem({
-  title: "QUIK 1",
-  message: "从 QUIK 1 中导入数据",
+  title: "CHATSHARE 1.0",
+  message: "从 CHATSHARE 1.0 中导入数据",
   type: "null",
   callback: quik1
 })
