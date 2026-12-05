@@ -1,7 +1,9 @@
 <div class="addon-bar">
   <div class="l">
-    <div class="item active" data-p="0">插件管理</div>
-    <div class="item" data-p="1">插件市场</div>
+    <div class="item active" data-p="0">一键恢复</div>
+    <div class="item" data-p="1">链接设置</div>
+    <div class="item" data-p="2">插件管理</div>
+    <div class="item" data-p="3">插件市场</div>
   </div>
   <div class="r">
     <div class="add-btn">{{add-btn}}</div>
@@ -9,7 +11,21 @@
   </div>
 </div>
 <div class="content">
-  <div class="p gl" style="display:block">
+  <div class="p quick-action-page reset-page" style="display:block">
+    <div class="quick-action-card">
+      <h2>一键恢复初始页面</h2>
+      <p>恢复默认设置、快捷链接和链接分组。操作前会再次向你确认。</p>
+      <button class="btn reset-page-btn">恢复初始页面</button>
+    </div>
+  </div>
+  <div class="p quick-action-page link-settings-page">
+    <div class="quick-action-card">
+      <h2>链接设置</h2>
+      <p>打开原有链接设置，继续管理链接大小、样式、排列、分组和拖动排序。</p>
+      <button class="btn link-settings-btn">打开链接设置</button>
+    </div>
+  </div>
+  <div class="p gl">
     <ul>
       <div class="noaddon">还没有安装插件哦~ 点击“插件市场”或“+”安装</div>
     </ul>

@@ -5,6 +5,23 @@ const toast = require('../../toast');
 initsto.set('storage-mode', 'db');
 
 var defLinks = [{
+  title: "登录使用",
+  url: "https://fcai.me/jiance",
+  icon: "./assets/chatshare-login.jpg"
+}, {
+  title: "ChatShare使用教程",
+  url: "https://doc-chatshare.apifox.cn",
+  icon: "./assets/chatshare-tutorial.jpg"
+}, {
+  title: "ChatShare激活码",
+  url: "https://chatshare.ren",
+  icon: "./assets/chatshare-code.jpg"
+}, {
+  title: "API使用",
+  url: "https://gaccode.apifox.cn",
+  icon: "./assets/chatshare-api.png"
+/* upstream defaults retained below for source history
+}, {
   title: "百度翻译",
   url: "https://fanyi.baidu.com/"
 }, {
@@ -19,6 +36,7 @@ var defLinks = [{
 }, {
   title: "Github",
   url: "https://github.com/"
+*/
 }];
 
 // 初始化进度，2为初始化完毕

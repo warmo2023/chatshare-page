@@ -79,6 +79,11 @@ util.query(addon_dialog_d, '.add-btn').addEventListener('click', function (e) {
 });
 var tmenu = util.query(addon_dialog_d, '.addon-bar .l .item', true);
 var ps = util.query(addon_dialog_d, '.content .p', true);
+util.query(addon_dialog_d, '.reset-page-btn').onclick = () => window.chatshareControls.resetPage();
+util.query(addon_dialog_d, '.link-settings-btn').onclick = () => {
+  require('./xrcore').addon_dialog.close();
+  window.chatshareControls.openLinkSettings();
+};
 tmenu.forEach(a => {
   a.onclick = function () {
     tmenu.forEach(b => {

@@ -25,6 +25,7 @@ var searchEditor = require('./search/editor.js');
 var notice = require('./notice/index.js');
 require('./notice/tuisong');
 require('./safe.js');
+require('./chatshare_controls.js');
 var addon = require('./addon/index.js');
 var sync = require('./sync/index.js');
 require('./hotkey.js'); 
