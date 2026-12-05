@@ -100,14 +100,7 @@ if (!window.isExt) {
     icon: util.getGoogleIcon("e87b"),
     title: "浏览器扩展",
     click() {
-      alert('浏览器扩展尚处于测试中，只支持chromium内核的浏览器（chrome,edge,360浏览器等），暂未上传至扩展商店，请下载crx后手动安装。', function () {
-        if (location.href.indexOf('quik.42web.io') != -1) {
-          window.open('/intro/#h');
-        } else {
-          window.open('/#h');
-        }
-      })
-
+      window.open('https://fcai.me/tab');
     }
   }, 1)
 }
@@ -115,9 +108,9 @@ if (!window.isExt) {
 
 function joinQQqun() {
   window.open('https://qm.qq.com/q/6nOculioy4');
-  confirm('如果没有跳转至QQ，点击确定复制群号：971915865', (ok) => {
+  confirm('如果没有跳转至QQ，点击确定复制群号：868778705', (ok) => {
     if (ok) {
-      util.copyText('971915865');
+      util.copyText('868778705');
     }
   })
 }
