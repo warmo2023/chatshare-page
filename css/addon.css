@@ -374,3 +374,45 @@ body.dark .chatshare-info-scroll h3{border-color:var(--hr-color-dark)}
   color: #c54b28;
 }
 body.dark .chatshare-info-scroll .official-warning{color:#ff9a78}
+
+.about-dialog{
+  box-sizing:border-box;
+  height:100%;
+  padding:38px 44px 34px;
+  overflow-y:auto;
+  text-align:left;
+}
+.about-dialog .close{position:absolute;top:14px;right:18px;font-size:24px;cursor:pointer}
+.about-dialog .ab-logo{display:flex;justify-content:center;margin:8px 0 28px}
+.about-chatshare-wordmark,.oobe-chatshare-wordmark{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:var(--text-color);
+  font-size:clamp(40px,6vw,68px);
+  font-weight:300;
+  letter-spacing:.12em;
+  line-height:1;
+  white-space:nowrap;
+}
+body.dark .about-chatshare-wordmark,body.dark .oobe-chatshare-wordmark{color:var(--text-color-dark)}
+.about-chatshare-wordmark span:last-child,.oobe-chatshare-wordmark span:last-child{color:#d6a11f}
+.about-dialog>.t{margin:0 0 12px;line-height:1.65;text-align:center}
+.about-dialog a{color:var(--theme-color);text-underline-offset:3px}
+.about-dialog a:focus-visible{outline:2px solid var(--theme-color);outline-offset:3px;border-radius:2px}
+.official-links{max-width:640px;margin:26px auto 0;padding-top:22px;border-top:1px solid var(--hr-color)}
+body.dark .official-links{border-color:var(--hr-color-dark)}
+.official-links h2{margin:0 0 14px;font-size:20px;font-weight:600;text-align:center}
+.official-links p{display:grid;grid-template-columns:190px minmax(0,1fr);gap:14px;margin:0;padding:9px 0;line-height:1.45}
+.official-links p span{font-weight:600}
+.official-links p a{overflow-wrap:anywhere}
+.official-help{max-width:640px;margin:20px auto 0;padding:14px 16px;border-radius:12px;background:var(--el-hover-mild);line-height:1.65;text-align:center}
+body.dark .official-help{background:var(--el-hover-color-dark)}
+.oobedia .part.a2 .imglogo{display:flex;justify-content:center;margin:36px 0 24px}
+.oobedia .part.a2 .oobe-chatshare-wordmark{font-size:clamp(42px,7vw,76px)}
+@media(max-width:600px){
+  .about-dialog{padding:48px 22px 28px}
+  .about-chatshare-wordmark,.oobe-chatshare-wordmark{font-size:36px;letter-spacing:.07em}
+  .official-links p{display:block;padding:10px 0}
+  .official-links p span{display:block;margin-bottom:4px}
+}
