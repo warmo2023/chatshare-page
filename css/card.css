@@ -1,0 +1,33 @@
+.cards{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top:0;
+  left:0;
+  z-index:8;
+  pointer-events: none;
+}
+.cards.top{
+  z-index: 10;
+}
+.cards .card{
+  box-sizing: border-box;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: var(--shadow-color) 0 1px 5px;
+  position: absolute;
+  background-color: var(--light-bg);
+  pointer-events: all;
+  opacity: 0;
+  display: none;
+}
+body.dialogblur .cards .card{
+  background-color: var(--light-bg-opa);
+  backdrop-filter: blur(10px);
+}
+body.dark .cards .card{
+  background-color: var(--dark-bg);
+}
+body.dialogblur.dark .cards .card{
+  background-color: var(--dark-bg-opa);
+}

@@ -1,0 +1,14 @@
+node_modules/
+.vscode/
+package-lock.json
+index-b.js
+index-b.css
+js2/
+index.dev.js
+pv.html
+rbegg2.js
+_quik-source/
+_visual-preview-backup/
+quik2-dev.zip
+deployed-index.html
+assets-logo.svg

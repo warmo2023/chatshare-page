@@ -1,0 +1,65 @@
+.sync-dialog .exportslist,.sync-dialog .importslist{
+  width: 100%;
+  height: calc(100% - 94px);
+  overflow: auto;
+}
+.sync-dialog .exportslist .item,.sync-dialog .importslist .item{
+  width: 100%;
+  height: 50px;
+}
+.sync-dialog .exportslist .item input,.sync-dialog .importslist .item input{
+  float: left;
+  width: 14px;
+  height: 14px;
+  margin: 18px;
+}
+.sync-dialog .exportslist .item .message{
+  width: calc(100% - 50px);
+  height: 100%;
+  float: left;
+}
+.sync-dialog .importslist .item .message{
+  width: calc(100% - 120px);
+  height: 100%;
+  float: left;
+}
+.sync-dialog .exportslist .item .message .title,
+.sync-dialog .importslist .item .message .title{
+  font-size: 16px;
+  padding-top: 4px;
+}
+.sync-dialog .exportslist .item .message .desc,
+.sync-dialog .importslist .item .message .desc{
+  font-size: 12px;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  color: var(--desc-text-color);
+  height: 24px;
+}
+.sync-dialog .importslist .item select{
+  float: left;
+  width: 50px;
+  height:20px;
+  margin: 5px;
+}
+.sync-dialog .importslist .item .installbtn{
+  float: left;
+  font-size: 12px;
+  background-color: var(--theme-color);
+  color: var(--theme-bg-text-color);
+  padding: 5px;
+  line-height: 15px;
+  margin:13px 3px;
+}
+.sync-dialog .importslist .item .installbtn.ing{
+  background-color: #0ff;
+}
+.sync-dialog .importslist .item .installbtn.err{
+  background-color: #f00;
+}
+.sync-dialog .btns{
+  float: right;
+  margin-top: 10px;
+  margin-right: 10px;
+}

@@ -1,0 +1,297 @@
+.d-c.addon-dialog{
+  width: 600px;
+  height: 400px;
+}
+
+.addon-bar{
+  width: 100%;
+  height: 40px;
+}
+.addon-bar .l{
+  float: left;
+}
+.addon-bar .l .item{
+  float: left;
+  height: 30px;
+  line-height: 30px;
+  padding: 0 10px;
+  border-radius: 5px;
+  margin-top: 5px;
+  margin-left: 10px;
+  cursor: pointer;
+  user-select: none;
+  color:var(--text-color);
+}
+.addon-bar .l .item:hover{
+  background-color: var(--el-hover-color);
+}
+body.dark .addon-bar .l .item{
+  color: var(--text-color-dark);
+}
+body.dark .addon-bar .l .item:hover{
+  background-color: var(--el-hover-color-dark);
+}
+.addon-bar .l .item.active{
+  background: var(--theme-color)!important;
+  color: var(--theme-bg-text-color);
+}
+.d-c.addon-dialog .content{
+  width: 100%;
+  height: calc(100% - 40px);
+  box-sizing: border-box;
+}
+.d-c.addon-dialog .content .p{
+  display: none;
+  width: 100%;
+  height: 100%;
+}
+.d-c.addon-dialog .p ul li{
+  height: 60px;
+  width: 100%;
+  border-bottom: var(--hr-color) solid 1px;
+  overflow: hidden;
+  transition: all .2s;
+}
+body.dark .d-c.addon-dialog .p ul li{
+  border-bottom: var(--hr-color-dark) solid 1px;
+}
+.d-c.addon-dialog .p ul li:hover{
+  background-color: var(--el-hover-mild);
+}
+body.dialogblur .d-c.addon-dialog .p ul li:hover{
+  background-color: var(--el-hover-mild-opa);
+}
+body.dark .d-c.addon-dialog .p ul li:hover{
+  background-color: var(--el-hover-color-dark);
+}
+body.dialogblur.dark .d-c.addon-dialog .p ul li:hover{
+  background-color: var(--el-hover-color-dark-opa);
+}
+body.dark .d-c.addon-dialog .p ul li.active{
+  background-color: var(--dark-bg);
+}
+body.dialogblur.dark .d-c.addon-dialog .p ul li.active{
+  background-color: var(--dark-bg-opa);
+}
+.d-c.addon-dialog .p ul li.active{
+  height: 200px;
+  background-color: var(--light-bg);
+}
+body.dialogblur .d-c.addon-dialog .p ul li.active{
+  background-color: var(--light-bg-opa);
+}
+.d-c.addon-dialog .p ul li .n{
+  overflow: hidden;
+  height: 60px;
+}
+.d-c.addon-dialog .p ul li .d{
+  overflow: hidden;
+  height: 600px;
+}
+.d-c.addon-dialog .p ul li .d .website{
+  color: var(--desc-text-color);
+  font-size: 14px;
+  text-indent: 2em;
+  padding-bottom: 5px;
+}
+.d-c.addon-dialog .p ul li .d .desc{
+  color: var(--desc-text-color);
+  font-size: 14px;
+  text-indent: 2em;
+  height: 80px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+} 
+.d-c.addon-dialog .controls{
+  float: right;
+}
+.d-c.addon-dialog .controls .btn{
+  color: #fff;
+  display: none;
+  float: left;
+  margin: 0 5px;
+}
+
+.d-c.addon-dialog .controls .ch_update{
+  background-color: #0cf;
+}
+.d-c.addon-dialog .controls .update,
+.d-c.addon-dialog .controls .install
+{
+  background-color: #09f;
+}
+.d-c.addon-dialog .controls .disable{
+  background-color: #333;
+}
+.d-c.addon-dialog .controls .enable,
+.d-c.addon-dialog .controls .installed
+{
+  background-color: #42db23;
+}
+.d-c.addon-dialog .controls .uninstall{
+  background-color: #f00;
+}
+.d-c.addon-dialog .controls .ch_update:hover{
+  background-color: #0ef;
+}
+.d-c.addon-dialog .controls .update:hover,
+.d-c.addon-dialog .controls .install:hover
+{
+  background-color: #0af;
+}
+.d-c.addon-dialog .controls .disable:hover{
+  background-color: #555;
+}
+.d-c.addon-dialog .controls .enable:hover{
+  background-color: #42db23;
+}
+.d-c.addon-dialog .controls .uninstall:hover{
+  background-color: #c00;
+}
+.d-c.addon-dialog .p ul{
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+}
+.d-c.addon-dialog .p ul li img{
+  width: 50px;
+  height: 50px;
+  margin: 5px;
+  float: left;
+}
+.d-c.addon-dialog .p ul li .ds{
+  float: left;
+  width: calc(100% - 80px);
+  height: 40px;
+  padding: 10px;
+}
+.d-c.addon-dialog .p ul li .ds .name{
+  line-height: 20px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.d-c.addon-dialog .p ul li .ds .name span{
+  float: left;
+}
+.d-c.addon-dialog .p ul li .ds .message{
+  line-height: 20px;
+  color: var(--desc-text-color);
+  font-size: 12px;
+}
+.d-c.addon-dialog .p ul li .ds .message span{
+  padding-right: 10px;
+}
+
+.addon-bar .r{
+  float: right;
+}
+.addon-bar .r>*{
+  float: left;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  user-select: none;
+  
+}
+.addon-bar .r>* span{
+  line-height: 40px;
+  text-align: center;
+  width: 40px;
+}
+.addon_install_ui .ma{
+  width:300px;
+}
+.addon_install_ui .ma .sth{
+  width: 100%;
+  height: 120px;
+}
+.addon_install_ui .ma .sth img{
+  width: 50px;
+  height: 50px;
+  margin:5px auto;
+  display:block;
+}
+.addon_install_ui .ma .sth p{
+  text-align: center;
+  font-size: 14px;
+  line-height: 20px;
+  padding-top: 5px;
+}
+.addon_install_ui .ma .sth p.version{
+  color: var(--desc-text-color);
+}
+.addon_install_ui .ma .progress{
+  width: 100%;
+  height:5px;
+}
+.addon_install_ui .ma .progress .r{
+  width: 0;
+  height: 5px;
+  background: var(--theme-color);
+  transition: all .3s;
+}
+.addon_install_ui .ma .progress.error .r{
+  background: #f00;
+}
+.addon_install_ui .ma .msg{
+  width: 100%;
+  height: 120px;
+}
+.addon_install_ui .ma .btns{
+  float: right;
+}
+
+@media(max-width: 600px){
+  .d-c.addon-dialog .content{
+    padding: 0;
+    width:100%;
+  }
+}
+.disabled_state,
+.official_state{
+  border-radius: 5px;
+  background-color: #444;
+  color: #fff;
+  display:block;
+  float: left;
+  font-size: 12px;
+  padding: 0 10px;
+  transform: scale(.8);
+}
+.official_state{
+  background-color: #42db23;
+}
+
+.d-c.addon-dialog .addon-search-box{
+  width: 100%;
+  height: 36px;
+}
+.d-c.addon-dialog .addon-search-box input{
+  width: calc(100% - 40px);
+  height: 34px;
+  float: left;
+  font-size: 16px;
+}
+.d-c.addon-dialog .addon-search-box button{
+  width: 34px;
+  height: 34px;
+  margin: 1px;
+  float: left;
+  background-color: transparent;
+  border: 0;
+  outline: 0;
+}
+.d-c.addon-dialog .p.ma ul{
+  height: calc(100% - 36px);
+}
+
+.noaddon{
+    color: #888;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

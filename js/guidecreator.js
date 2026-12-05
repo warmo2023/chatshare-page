@@ -1,0 +1,42 @@
+// 提供方便的引导卡片构建器
+const card = require("./card");
+
+module.exports = {
+    /**
+     * 创建引导
+     * @param {Array<Object>} steps 每步提供text和offset{top,left,bottom,right}
+     * @param {Function} cb 引导完成回调
+     * @param {Boolean} istopper z-index是否高于dialog，默认false
+     */
+    create(steps, cb, istopper=false){
+        if (steps.length == 0) { cb(); return; }
+        var _card = new card({
+            content: "<div class=\"guide-text\"></div><div class=\"btn ok\">确定</div>",
+            class: "guide-card",
+            offset: { top: 0, left: 0 },
+            width: 200,
+            topper: istopper
+        });
+        var _cd = _card.getCardDom();
+        var j = 0;
+        function dostep() {
+            _cd.$('.guide-text').html(steps[j].text);
+            if (_card.isShow) {
+                _card.setOffset(steps[j].offset, 300);
+            } else {
+                _card.setOffset(steps[j].offset);
+                _card.show(300);
+            }
+        }
+        dostep();
+        _cd.$('.btn.ok').on('click', () => {
+            j++;
+            if (j >= steps.length) {
+                _card.hide(300);
+                cb();
+            } else {
+                dostep(j);
+            }
+        })
+    }
+}

@@ -1,0 +1,39 @@
+.topper .item,
+.bottomer .item{
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  user-select: none;
+  margin: 5px;
+  border-radius: 30px;
+}
+.topper .item:hover,
+.bottomer .item:hover{
+  background-color: var(--icon-btn-hover);
+}
+body.dark .topper .item:hover,
+body.dark .bottomer .item:hover,
+body.t-dark .topper .item:hover,
+body.t-dark .bottomer .item:hover{
+  background-color: var(--icon-btn-hover-dark);
+}
+body.t-dark .topper .item,
+body.t-dark .bottomer .item{
+  color: var(--text-color-dark);
+}
+
+.topper .item .material-symbols-outlined,
+  .bottomer .item .material-symbols-outlined{
+  font-size: 20px;
+  line-height: 30px;
+}
+.round-anim{
+  animation: icon_round 1s linear;
+}
+@keyframes icon_round {
+  0%{
+    transform: rotate(0deg);
+  }100%{
+    transform: rotate(360deg);
+  }
+}
