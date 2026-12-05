@@ -126,7 +126,7 @@
   visibility: visible;
   opacity: 1;
 }
-.d-c.about-dialog > .about-dialog{
+.d-c.about-dialog > .about-dialog-content{
   display: block;
   box-sizing: border-box;
   width: 100%;
@@ -137,7 +137,7 @@
   overflow: visible;
   text-align: left;
 }
-.d-c.about-dialog > .about-dialog > .ab-logo{
+.d-c.about-dialog > .about-dialog-content > .ab-logo{
   display: flex;
   width: auto;
   min-height: 76px;

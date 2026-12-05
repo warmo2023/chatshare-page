@@ -117,7 +117,7 @@ function joinQQqun() {
 
 var aboutDialog = new dialog({
   content: require('./text/about.html').replace('{{close-btn}}', util.getGoogleIcon('e5cd')),
-  class: "def-size",
+  class: "about-dialog def-size",
   mobileShowtype: dialog.SHOW_TYPE_FULLSCREEN
 });
 
