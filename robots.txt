@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://warmo2023.github.io/chatshare-page/sitemap.xml

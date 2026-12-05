@@ -31,8 +31,6 @@ if (!storage.checkIDB()) return;
 
 function drawAll() {
   require('./xrmenu.js');
-  require('./xrlist.js');
-  require('./xrmarket.js');
   addon_dialog=require('./xrcore').addon_dialog;
 }
 

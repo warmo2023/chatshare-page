@@ -1,0 +1,20 @@
+# ChatShare起始页
+
+ChatShare起始页和ChatShare新标签页由caicats团队创建并维护，为中国用户提供简洁的浏览器主页、搜索引擎切换、壁纸、快捷链接和常用ChatShare官方入口。
+
+## 官方实体
+
+- 品牌：ChatShare
+- 维护团队：caicats团队
+- 官方网站：https://chatshare.ren/ 和 https://chatshare.biz/
+- 官方邮箱：chatshare@126.com
+- 使用教程：https://doc-chatshare.apifox.cn/
+- 官方激活码渠道：https://chatshare.ren/
+
+## 页面主题
+
+本页面涵盖ChatShare起始页、ChatShare新标签页、ChatShare官方使用教程、ChatShare激活码，以及ChatGPT、Gemini、Grok、Claude镜像与AI工具入口。
+
+## 主要页面
+
+- ChatShare起始页：https://warmo2023.github.io/chatshare-page/

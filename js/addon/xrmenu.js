@@ -68,7 +68,8 @@ var addon_menu = new menu({
   }
 });
 
-util.query(addon_dialog_d, '.add-btn').addEventListener('click', function (e) {
+var addBtn = util.query(addon_dialog_d, '.add-btn');
+if (addBtn) addBtn.addEventListener('click', function (e) {
   e.stopPropagation();
   var b = this.getBoundingClientRect();
   addon_menu.setOffset({
@@ -83,6 +84,10 @@ util.query(addon_dialog_d, '.reset-page-btn').onclick = () => window.chatshareCo
 util.query(addon_dialog_d, '.link-settings-btn').onclick = () => {
   require('./xrcore').addon_dialog.close();
   window.chatshareControls.openLinkSettings();
+};
+util.query(addon_dialog_d, '.wallpaper-settings-btn').onclick = () => {
+  require('./xrcore').addon_dialog.close();
+  require('../background/core').openSettings();
 };
 tmenu.forEach(a => {
   a.onclick = function () {

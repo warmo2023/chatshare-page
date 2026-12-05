@@ -132,13 +132,16 @@ var addom = aboutDialog.getDialogDom();
 addom.$('.close').onclick = () => {
   aboutDialog.close();
 }
-addom.$('.t.thanks a').onclick = () => {
-  if (!thaDialog) {
-    drawThank();
+var thanksLink = addom.$('.t.thanks a');
+if (thanksLink) {
+  thanksLink.onclick = () => {
+    if (!thaDialog) {
+      drawThank();
+    }
+    setTimeout(() => {
+      thaDialog.open();
+    }, 50);
   }
-  setTimeout(() => {
-    thaDialog.open();
-  }, 50);
 }
 setTimeout(() => {
   addom.$('.ver span').text(window.version.version);

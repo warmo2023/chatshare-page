@@ -316,3 +316,61 @@ body.dark .quick-action-card{
 body.dark .quick-action-card h2{color:var(--text-color-dark)}
 .quick-action-card p{margin:0 0 22px;color:var(--desc-text-color);line-height:1.7}
 .quick-action-card .btn{display:inline-block;padding:9px 18px;background:var(--theme-color);color:var(--theme-bg-text-color)}
+.quick-action-card .btn{
+  min-width: 168px;
+  min-height: 46px;
+  padding: 8px 22px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 30px;
+}
+.quick-action-card .btn:focus-visible{
+  outline: 3px solid color-mix(in srgb, var(--theme-color) 35%, transparent);
+  outline-offset: 3px;
+}
+.chatshare-info-page{
+  box-sizing: border-box;
+  padding: 4px 12px 12px;
+}
+.chatshare-info-scroll{
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  padding: 14px 22px 24px;
+  overflow-y: auto;
+  color: var(--text-color);
+}
+body.dark .chatshare-info-scroll{color:var(--text-color-dark)}
+.chatshare-info-scroll h2{
+  margin: 0 0 12px;
+  font-size: 25px;
+  font-weight: 600;
+}
+.chatshare-info-scroll h3{
+  margin: 24px 0 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--hr-color);
+  font-size: 19px;
+}
+body.dark .chatshare-info-scroll h3{border-color:var(--hr-color-dark)}
+.chatshare-info-scroll p{
+  max-width: 72ch;
+  margin: 0 0 14px;
+  line-height: 1.75;
+}
+.chatshare-info-scroll a{
+  color: var(--theme-color);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.chatshare-info-scroll a:focus-visible{
+  outline: 2px solid var(--theme-color);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.chatshare-info-scroll .official-warning{
+  margin-top: 20px;
+  color: #c54b28;
+}
+body.dark .chatshare-info-scroll .official-warning{color:#ff9a78}

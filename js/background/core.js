@@ -286,6 +286,7 @@ function opendia() {
 }
 
 module.exports= {
+  openSettings: opendia,
   pushBgDrawer,
   getbg,
   setbg,

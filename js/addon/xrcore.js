@@ -4,8 +4,7 @@ const util = require('../util');
 var addon_dialog = new dialog({
     content: (require('./mb/addon_list.mb.html'))
         .replace('{{close-btn}}', util.getGoogleIcon('e5cd'))
-        .replace('{{search}}', util.getGoogleIcon('e8b6'))
-        .replace('{{add-btn}}', util.getGoogleIcon('e145')),
+        .replace('{{search}}', util.getGoogleIcon('e8b6')),
     mobileShowtype: dialog.SHOW_TYPE_FULLSCREEN,
     class: "addon-dialog"
 });
