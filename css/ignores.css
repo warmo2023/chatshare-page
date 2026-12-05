@@ -110,7 +110,7 @@
 .d-c.about-dialog{
   box-sizing: border-box;
   display: block;
-  height: 100%;
+  height: min(500px, calc(100% - 32px));
   padding: 38px 44px 34px;
   overflow-x: hidden;
   overflow-y: auto;
@@ -121,7 +121,7 @@
   justify-content: center;
   align-items: center;
   width: auto;
-  min-height: 76px;
+  min-height: 38px;
   margin: 8px auto 28px;
   visibility: visible;
   opacity: 1;
@@ -140,11 +140,11 @@
 .d-c.about-dialog > .about-dialog-content > .ab-logo{
   display: flex;
   width: auto;
-  min-height: 76px;
+  min-height: 38px;
   margin: 8px auto 28px;
 }
 @media(max-width:600px){
-  .d-c.about-dialog{padding:48px 22px 28px}
+  .dialog.mobile-show-full .d-c.about-dialog{height:min(500px, calc(100% - 32px));padding:38px 22px 28px}
 }
 .thank-con ul{
   margin: 15px 0;
