@@ -3,11 +3,12 @@ const { settingStp } = require("../../setting");
 const util = require("../../util");
 const { refsay, getNowSay } = require("../core");
 
-  var def='海内存知己，天涯若比邻'; 
+  const defaultSay = '追光的人，终会光芒万丈';
+  const previousDefault = '海内存知己，天涯若比邻';
   let stp=settingStp;
 
-  if(!stp.usersay){
-    stp.usersay=def;
+  if (!stp.usersay || stp.usersay === previousDefault) {
+    stp.usersay = defaultSay;
   }
 
   var sayseditordialog=null;
