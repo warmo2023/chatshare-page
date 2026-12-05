@@ -100,7 +100,7 @@ var initsto = storage('background', {
 
   },
   title: "背景",
-  desc: "QUIK起始页背景相关配置"
+  desc: "CHATSHARE起始页背景相关配置"
 });
 var tabindexCount = 0;
 

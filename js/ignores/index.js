@@ -11,7 +11,7 @@ var igsg = new SettingGroup({
 mainSetting.addNewGroup(igsg);
 var aboutSi = new SettingItem({
   type: 'null',
-  title: "关于QUIK起始页",
+  title: "关于CHATSHARE起始页",
   index: 1,
   callback() {
     aboutDialog.open();
@@ -85,7 +85,7 @@ igsg.addNewItem(joinqqSi);
 
 mainmenu.pushMenu({
   icon: util.getGoogleIcon('e88e'),
-  title: "关于QUIK",
+  title: "关于CHATSHARE",
   click() {
     aboutDialog.open();
   }

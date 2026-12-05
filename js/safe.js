@@ -63,7 +63,7 @@ gaoji.addNewItem(xnse);
 
 var clse = new SettingItem({
     title: "清除数据",
-    message: "清除QUIK起始页的所有数据",
+    message: "清除CHATSHARE起始页的所有数据",
     index: 2,
     type: "null",
     callback() {
@@ -95,7 +95,7 @@ gaoji.addNewItem(clse);
 
 var clse2 = new SettingItem({
     title: "还原设置",
-    message: "还原QUIK起始页的默认设置",
+    message: "还原CHATSHARE起始页的默认设置",
     index: 2,
     type: "null",
     callback() {

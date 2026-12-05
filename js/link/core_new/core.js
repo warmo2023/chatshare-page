@@ -3,7 +3,7 @@ var {storage,dbTool}=require('../../storage');
 var initsto = storage('link', {
   sync: true,
   title:"链接",
-  desc:"QUIK起始页链接数据",
+  desc:"CHATSHARE起始页链接数据",
   websync:true,
   get:async function(){
     var a=initsto.getAll();
