@@ -1,5 +1,5 @@
 const CACHE_NAME = "chatshare-quik-v14";
-const appFiles = new Set(["./", "./index.html", "./index.bundle.css", "./index.bundle.js", "./assets/localforage.js"]
+const appFiles = new Set(["./", "./index.html", "./index.bundle.css", "./index.bundle.js", "./assets/localforage.js", "./assets/chatshare-icon.png"]
   .map(path => new URL(path, self.registration.scope).href));
 
 self.addEventListener("install", event => event.waitUntil(self.skipWaiting()));
